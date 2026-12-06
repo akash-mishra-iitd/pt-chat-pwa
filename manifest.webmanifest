@@ -1,0 +1,59 @@
+{
+  "name": "Project Tracker Chat & Jarvis",
+  "short_name": "PT Chat",
+  "description": "Standalone installable Project Tracker Chat app with @jarvis voice task editing and Reporter/Project Creator approval workflow.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f7f9",
+  "theme_color": "#0f9d58",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Reviews Inbox",
+      "short_name": "Reviews",
+      "description": "Open pending Jarvis task change reviews",
+      "url": "./?tab=reviews",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Chat CV-4",
+      "short_name": "CV-4",
+      "description": "Open conversation CV-4",
+      "url": "./?chat=CV-4",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
